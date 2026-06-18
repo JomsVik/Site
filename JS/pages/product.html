@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карточка товара — СуперМаркет</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header></header>
+
+  <div class="container product-page">
+    <div id="product-container"></div>
+
+    <section class="reviews-section" id="reviews-section">
+      <h2>Отзывы о товаре</h2>
+      <div class="average-rating" id="average-rating"></div>
+
+      <div class="review-form" id="review-form" style="display: none;">
+        <h3>Оставить отзыв</h3>
+        <div class="rating-input">
+          <span>Ваша оценка:</span>
+          <div class="rating-stars" id="rating-stars"></div>
+        </div>
+        <textarea id="review-text" rows="4" placeholder="Напишите ваш отзыв (минимум 10 символов)"></textarea>
+        <button class="btn-submit-review" id="btn-submit-review">Отправить отзыв</button>
+      </div>
+
+      <div class="reviews-list" id="reviews-list"></div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 СуперМаркет. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="../js/utils.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/reviews.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/favorites.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
