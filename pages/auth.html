@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход / Регистрация — СуперМаркет</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header></header>
+
+  <div class="container auth-page">
+    <div class="auth-container">
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tab-login">Вход</button>
+        <button class="auth-tab" id="tab-register">Регистрация</button>
+      </div>
+
+      <form class="auth-form active" id="login-form">
+        <h2>Вход в личный кабинет</h2>
+        <div class="form-group">
+          <label for="login-email">Email</label>
+          <input type="email" id="login-email" placeholder="Введите ваш email" required>
+        </div>
+        <div class="form-group">
+          <label for="login-password">Пароль</label>
+          <input type="password" id="login-password" placeholder="Введите пароль" required>
+        </div>
+        <div class="form-message" id="login-message"></div>
+        <button type="submit" class="btn-submit">Войти</button>
+      </form>
+
+      <form class="auth-form" id="register-form">
+        <h2>Регистрация</h2>
+        <div class="form-group">
+          <label for="register-name">Имя</label>
+          <input type="text" id="register-name" placeholder="Введите ваше имя" required>
+        </div>
+        <div class="form-group">
+          <label for="register-email">Email</label>
+          <input type="email" id="register-email" placeholder="Введите ваш email" required>
+        </div>
+        <div class="form-group">
+          <label for="register-password">Пароль</label>
+          <input type="password" id="register-password" placeholder="Минимум 6 символов" required minlength="6">
+        </div>
+        <div class="form-group">
+          <label for="register-password-confirm">Подтвердите пароль</label>
+          <input type="password" id="register-password-confirm" placeholder="Повторите пароль" required minlength="6">
+        </div>
+        <div class="form-message" id="register-message"></div>
+        <button type="submit" class="btn-submit">Зарегистрироваться</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 СуперМаркет. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="../js/utils.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
